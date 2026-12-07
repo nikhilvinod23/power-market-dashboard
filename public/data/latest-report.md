@@ -1,14 +1,14 @@
 # ERCOT Market Review
 
-Published 2026-12-07T02:57:35Z. All times in charts are Central Time.
+Published 2026-12-07T13:52:56Z. All times in charts are Central Time.
 
 ## Daily
 
-Complete Houston RT price hours: 24. Average RT: 26.68 $/MWh. Peak observed load: 56393.71 MW. Net load error MAE: 6081.62 MW across 24 matched hours. Events: 34.
+Complete Houston RT price hours: 24. Average RT: 21.91 $/MWh. Peak observed load: 53763.56 MW. Net load error MAE: 5865.2 MW across 23 matched hours. Events: 22.
 
 ## Weekly
 
-Complete Houston RT price hours: 168. Average RT: 35.48 $/MWh. Peak observed load: 60108.46 MW. Net load error MAE: 3016.05 MW across 168 matched hours. Events: 130.
+Complete Houston RT price hours: 168. Average RT: 35.06 $/MWh. Peak observed load: 60108.46 MW. Net load error MAE: 3081.93 MW across 167 matched hours. Events: 131.
 
 ## Methodology
 
